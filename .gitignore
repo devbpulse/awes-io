@@ -4,7 +4,6 @@
 /public/storage
 /storage/*.key
 /vendor
-.env
 .phpunit.result.cache
 docker-compose.yml
 composer.lock
@@ -14,3 +13,4 @@ Homestead.yaml
 npm-debug.log
 yarn-error.log
 .idea
+config.bat
